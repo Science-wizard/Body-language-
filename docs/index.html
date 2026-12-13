@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRESENCE — The Art of Body Language</title>
+<meta name="description" content="Learn the art of body language, master non-verbal communication, and develop the confidence to navigate any room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="topnav">
+  <a class="logo" href="#hero">PRESENCE<span>.</span></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#pillars">Seven Pillars</a>
+    <a href="#studio">Visual Studio</a>
+    <a href="#simulator">Room Simulator</a>
+    <a href="#mirror">Mirror Studio</a>
+    <a href="#assessment">Assessment</a>
+  </nav>
+  <div class="nav-right">
+    <span class="nav-progress" title="Your training progress"><i id="navProgressBar"></i><b id="navProgressText">0%</b></span>
+    <a class="btn btn-gold btn-sm" href="#assessment">Begin Training</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#pillars">Seven Pillars</a><a href="#studio">Visual Studio</a><a href="#simulator">Room Simulator</a><a href="#mirror">Mirror Studio</a><a href="#assessment">Assessment</a><a href="#daily">Daily Practice</a>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="hero">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <p class="hero-side-text" aria-hidden="true">MOVE WITH INTENTION — SPEAK WITH CLARITY</p>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">🦅 &nbsp;PRESENCE — THE ART OF BODY LANGUAGE</p>
+      <h1 class="reveal">Your presence<br>speaks <em>before</em><br>you do.</h1>
+      <p class="hero-sub reveal">Learn the art of body language, master non-verbal communication, and develop the confidence to navigate any room — the boardroom, the networking floor, the stage, the unfamiliar.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-gold" href="#studio">Enter the Visual Studio</a>
+        <a class="btn btn-ghost" href="#assessment">Take the Assessment ↓</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div><strong>7</strong><span>Pillars of Presence</span></div>
+        <div><strong>5</strong><span>Room Scenarios</span></div>
+        <div><strong>14</strong><span>Questions · 7 Dimensions</span></div>
+        <div><strong>∞</strong><span>Calm, anywhere</span></div>
+      </div>
+    </div>
+
+    <div class="hero-figure reveal" id="heroFigure">
+      <svg viewBox="0 0 400 560" role="img" aria-label="Animated figure demonstrating relaxed, aligned posture">
+        <ellipse class="fig-shadow" cx="200" cy="528" rx="110" ry="12"/>
+        <g class="breathe">
+          <circle class="fig-head" cx="200" cy="66" r="27"/>
+          <path class="fig-neck" d="M200 90 L200 112"/>
+          <path class="fig-torso" d="M200 110 L200 288"/>
+          <path class="fig-shoulders" d="M158 122 L242 122"/>
+          <path class="fig-arm-l" d="M158 122 L146 208 L150 292"/>
+          <path class="fig-arm-r" d="M242 122 L254 208 L250 292"/>
+          <path class="fig-leg-l" d="M188 288 L180 408 L176 512"/>
+          <path class="fig-leg-r" d="M212 288 L220 408 L224 512"/>
+          <path class="fig-shoe-l" d="M176 512 L162 516"/>
+          <path class="fig-shoe-r" d="M224 512 L238 516"/>
+          <path class="fig-suit" d="M168 118 L200 176 L232 118 L224 292 L176 292 Z"/>
+        </g>
+        <g class="fig-note" style="--d:.1s"><circle cx="240" cy="64" r="4"/><path d="M244 64 H290"/><text x="296" y="60">Head level,</text><text x="296" y="76">unhurried gaze</text></g>
+        <g class="fig-note" style="--d:.35s"><circle cx="152" cy="130" r="4"/><path d="M148 130 H100"/><text x="96" y="126" text-anchor="end">Shoulders</text><text x="96" y="142" text-anchor="end">down &amp; back</text></g>
+        <g class="fig-note" style="--d:.6s"><circle cx="150" cy="290" r="4"/><path d="M146 290 H100"/><text x="96" y="286" text-anchor="end">Open hands,</text><text x="96" y="302" text-anchor="end">at rest</text></g>
+        <g class="fig-note" style="--d:.85s"><circle cx="224" cy="500" r="4"/><path d="M228 500 H290"/><text x="296" y="496">Weight even,</text><text x="296" y="512">ready to move</text></g>
+      </svg>
+      <div class="hero-figure-tag">NEUTRAL ALIGNMENT <span>· drag the Visual Studio slider to feel the difference</span></div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#why" aria-label="Scroll down"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<!-- ══════════ WHY ══════════ -->
+<section class="section" id="why">
+  <div class="wrap">
+    <p class="eyebrow reveal">01 — WHY IT MATTERS</p>
+    <h2 class="reveal">The way you carry yourself<br>communicates <em>before</em> you speak.</h2>
+    <p class="lead reveal">Posture, facial expression, gesture, eye contact, walking style and spatial awareness all speak for you — yet almost no one is ever taught them. PRESENCE bridges that gap: structured lessons, living visual demonstrations, room simulations and guided practice.</p>
+    <div class="card-row">
+      <article class="info-card reveal"><span class="card-num">I</span><h3>Confidence without arrogance</h3><p>Authority without aggression. You are not performing dominance — you are simply comfortable in your own body.</p></article>
+      <article class="info-card reveal"><span class="card-num">II</span><h3>Composure without coldness</h3><p>Listening without appearing distracted. Speaking without hesitation. Disagreeing without defensiveness.</p></article>
+      <article class="info-card reveal"><span class="card-num">III</span><h3>Presence without proving</h3><p>Walk into a room without needing to prove anything. Your composure speaks naturally.</p></article>
+    </div>
+    <div class="context-note reveal">
+      <strong>Read people in context — never by dictionary.</strong>
+      Crossed arms don't automatically mean defensiveness. Avoided eye contact doesn't mean dishonesty. Posture and gesture vary across cultures and people. This academy trains <em>your</em> communication — it never claims to read minds.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SEVEN PILLARS ══════════ -->
+<section class="section alt" id="pillars">
+  <div class="wrap">
+    <p class="eyebrow reveal">02 — THE CURRICULUM</p>
+    <h2 class="reveal">The Seven Pillars<br>of <em>Presence</em></h2>
+    <p class="lead reveal">Seven learnable skills. Select a pillar to explore its topics, drills and objective — then mark it learned as you train.</p>
+    <div class="pillars-layout">
+      <div class="pillar-list reveal" id="pillarList" role="tablist" aria-label="Seven pillars"></div>
+      <article class="pillar-detail reveal" id="pillarDetail" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ VISUAL STUDIO ══════════ -->
+<section class="section" id="studio">
+  <div class="wrap">
+    <p class="eyebrow reveal">03 — BODY LANGUAGE VISUAL ACADEMY</p>
+    <h2 class="reveal">Don't just read it.<br><em>See</em> the difference.</h2>
+    <p class="lead reveal">Living demonstrations — move the slider, follow the gaze, feel the rhythm. Every lesson answers five questions: what is happening, why it matters, what to notice, common mistakes, and how to practise.</p>
+
+    <div class="studio-tabs reveal" role="tablist" aria-label="Visual demonstrations">
+      <button class="studio-tab active" data-tab="posture" role="tab" aria-selected="true">🧍 Posture</button>
+      <button class="studio-tab" data-tab="eyes" role="tab" aria-selected="false">👁️ Eye Contact</button>
+      <button class="studio-tab" data-tab="gestures" role="tab" aria-selected="false">✋ Gestures</button>
+      <button class="studio-tab" data-tab="walking" role="tab" aria-selected="false">🚶 Walking</button>
+    </div>
+
+    <!-- POSTURE -->
+    <div class="studio-pane active" id="pane-posture">
+      <div class="studio-stage">
+        <svg viewBox="0 0 400 540" class="skeleton-svg" id="skeletonSvg" role="img" aria-label="Interactive posture figure">
+          <ellipse cx="200" cy="512" rx="100" ry="10" class="fig-shadow"/>
+          <line id="sk-spine" class="sk-bone sk-spine"/>
+          <line id="sk-armL1" class="sk-bone"/><line id="sk-armL2" class="sk-bone"/>
+          <line id="sk-armR1" class="sk-bone"/><line id="sk-armR2" class="sk-bone"/>
+          <line id="sk-legL1" class="sk-bone"/><line id="sk-legL2" class="sk-bone"/>
+          <line id="sk-legR1" class="sk-bone"/><line id="sk-legR2" class="sk-bone"/>
+          <line id="sk-shoulders" class="sk-bone sk-accent"/>
+          <line id="sk-hips" class="sk-bone sk-accent"/>
+          <circle id="sk-head" r="26" class="sk-head"/>
+          <g id="sk-face"><circle id="sk-eyeL" r="2.6"/><circle id="sk-eyeR" r="2.6"/><path id="sk-mouth"/></g>
+          <g class="sk-joint" id="sk-joints"></g>
+        </svg>
+        <div class="pose-labels"><span id="labelTense">TENSE</span><span id="labelNeutral" class="on">NEUTRAL</span></div>
+        <div class="slider-block">
+          <label for="poseSlider">Drag — tense <span>↔</span> neutral</label>
+          <input type="range" id="poseSlider" min="0" max="100" value="100" aria-label="Posture tension slider">
+          <div class="slider-readout" id="poseReadout">Relaxed shoulders · head level · hands at rest</div>
+        </div>
+      </div>
+      <aside class="lesson-card">
+        <h3 id="postureLessonTitle">Neutral, relaxed alignment</h3>
+        <dl>
+          <div><dt>What is happening?</dt><dd id="pl-what"></dd></div>
+          <div><dt>Why it matters</dt><dd id="pl-why"></dd></div>
+          <div><dt>Notice</dt><dd id="pl-notice"></dd></div>
+          <div><dt>Common mistakes</dt><dd id="pl-mistakes"></dd></div>
+          <div><dt>Practise it</dt><dd id="pl-practice"></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <!-- EYES -->
+    <div class="studio-pane" id="pane-eyes">
+      <div class="studio-stage">
+        <div class="face-demo" id="faceDemo">
+          <svg viewBox="0 0 320 260" role="img" aria-label="Face demonstrating eye contact">
+            <ellipse cx="160" cy="128" rx="92" ry="108" class="face-oval"/>
+            <path class="face-hair" d="M72 108 Q80 18 160 16 Q240 18 248 108 Q232 52 160 48 Q88 52 72 108Z"/>
+            <path class="face-brow" id="browL" d="M102 104 Q122 94 142 102"/>
+            <path class="face-brow" id="browR" d="M178 102 Q198 94 218 104"/>
+            <g class="eye"><ellipse cx="122" cy="122" rx="21" ry="13"/><g id="pupilL"><circle r="6.5"/><circle class="eye-shine" cx="2" cy="-2" r="2"/></g></g>
+            <g class="eye"><ellipse cx="198" cy="122" rx="21" ry="13"/><g id="pupilR"><circle r="6.5"/><circle class="eye-shine" cx="2" cy="-2" r="2"/></g></g>
+            <path class="face-nose" d="M160 128 L154 160 Q160 166 168 160"/>
+            <path class="face-mouth" id="mouthPath" d="M138 190 Q160 202 182 190"/>
+          </svg>
+          <div class="lid lid-t" id="lidT"></div>
+        </div>
+        <p class="demo-hint">Move your cursor around this page — in <b>Natural</b> mode, the gaze follows you.</p>
+        <div class="toggle-row" role="group" aria-label="Eye contact mode">
+          <button class="toggle-btn active" data-eyemode="natural">Natural contact</button>
+          <button class="toggle-btn" data-eyemode="staring">Excessive staring</button>
+          <button class="toggle-btn" data-eyemode="away">Looking away</button>
+        </div>
+      </div>
+      <aside class="lesson-card">
+        <h3 id="eyesLessonTitle">Natural conversational eye contact</h3>
+        <dl>
+          <div><dt>What is happening?</dt><dd id="el-what"></dd></div>
+          <div><dt>Why it matters</dt><dd id="el-why"></dd></div>
+          <div><dt>Notice</dt><dd id="el-notice"></dd></div>
+          <div><dt>Common mistakes</dt><dd id="el-mistakes"></dd></div>
+          <div><dt>Practise it</dt><dd id="el-practice"></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <!-- GESTURES -->
+    <div class="studio-pane" id="pane-gestures">
+      <div class="studio-stage">
+        <svg viewBox="0 0 360 320" class="gesture-svg calm" id="gestureSvg" role="img" aria-label="Animated hand gestures">
+          <circle cx="180" cy="52" r="30" class="g-head"/>
+          <path class="g-torso" d="M180 84 L180 250"/>
+          <path class="g-shoulders" d="M122 104 L238 104"/>
+          <g class="g-arm-l"><path d="M122 104 L96 176"/><g class="g-hand" id="gestureHandL"><path d="M96 176 q-16 22 2 34 M96 176 q-2 26 16 32 M96 176 q4 24 20 26"/></g></g>
+          <g class="g-arm-r"><path d="M238 104 L264 176"/><g class="g-hand" id="gestureHandR"><path d="M264 176 q16 22 -2 34 M264 176 q2 26 -16 32 M264 176 q-4 24 -20 26"/></g></g>
+          <path class="g-belt" d="M150 252 H210"/>
+        </svg>
+        <div class="toggle-row" role="group" aria-label="Gesture style">
+          <button class="toggle-btn active" data-gmode="calm">Purposeful gestures</button>
+          <button class="toggle-btn" data-gmode="fidget">Distracting fidgeting</button>
+        </div>
+      </div>
+      <aside class="lesson-card">
+        <h3 id="gesturesLessonTitle">Open-hand, purposeful movement</h3>
+        <dl>
+          <div><dt>What is happening?</dt><dd id="gl-what"></dd></div>
+          <div><dt>Why it matters</dt><dd id="gl-why"></dd></div>
+          <div><dt>Notice</dt><dd id="gl-notice"></dd></div>
+          <div><dt>Common mistakes</dt><dd id="gl-mistakes"></dd></div>
+          <div><dt>Practise it</dt><dd id="gl-practice"></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <!-- WALKING -->
+    <div class="studio-pane" id="pane-walking">
+      <div class="studio-stage">
+        <svg viewBox="0 0 360 360" class="walk-svg calm" id="walkSvg" role="img" aria-label="Animated walking figure">
+          <line x1="20" y1="318" x2="340" y2="318" class="walk-ground"/>
+          <g class="walk-bob">
+            <circle cx="186" cy="62" r="24" class="w-head"/>
+            <path class="w-torso" d="M182 86 L172 196"/>
+            <g class="w-leg-back"><path d="M172 196 L158 262 L160 312"/></g>
+            <g class="w-leg-front"><path d="M172 196 L188 262 L196 312"/></g>
+            <g class="w-arm-back"><path d="M178 104 L166 158 L172 200"/></g>
+            <g class="w-arm-front"><path d="M178 104 L196 156 L192 202"/></g>
+          </g>
+        </svg>
+        <div class="toggle-row" role="group" aria-label="Walking style">
+          <button class="toggle-btn active" data-wmode="calm">Composed walk</button>
+          <button class="toggle-btn" data-wmode="hurried">Hurried walk</button>
+        </div>
+      </div>
+      <aside class="lesson-card">
+        <h3 id="walkingLessonTitle">An unhurried, even rhythm</h3>
+        <dl>
+          <div><dt>What is happening?</dt><dd id="wl-what"></dd></div>
+          <div><dt>Why it matters</dt><dd id="wl-why"></dd></div>
+          <div><dt>Notice</dt><dd id="wl-notice"></dd></div>
+          <div><dt>Common mistakes</dt><dd id="wl-mistakes"></dd></div>
+          <div><dt>Practise it</dt><dd id="wl-practice"></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SIMULATOR ══════════ -->
+<section class="section alt" id="simulator">
+  <div class="wrap">
+    <p class="eyebrow reveal">04 — SOCIAL ROOM SIMULATOR 🏛️</p>
+    <h2 class="reveal">Rehearse the room<br>before you <em>enter</em> it.</h2>
+    <p class="lead reveal">Five real rooms. Real decisions. Honest feedback on every choice — how you enter, listen, introduce yourself, and hold your ground.</p>
+    <div class="sim-layout">
+      <div class="sim-list reveal" id="simList"></div>
+      <div class="sim-stage reveal" id="simStage" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ MIRROR STUDIO ══════════ -->
+<section class="section" id="mirror">
+  <div class="wrap">
+    <p class="eyebrow reveal">05 — MIRROR PRACTICE STUDIO 🪞</p>
+    <h2 class="reveal">Practise in private.<br>Arrive <em>composed</em>.</h2>
+    <p class="lead reveal">Guided drills with a timer and step-by-step cues. Optionally switch on your camera for a live mirror — the feed never leaves your device.</p>
+    <div class="mirror-layout">
+      <div class="mirror-exercises reveal" id="mirrorExercises"></div>
+      <div class="mirror-stage reveal">
+        <div class="mirror-screen">
+          <video id="mirrorVideo" playsinline muted hidden></video>
+          <div class="mirror-placeholder" id="mirrorPlaceholder">
+            <svg viewBox="0 0 200 200" class="mirror-figure" aria-hidden="true"><circle cx="100" cy="52" r="20"/><path d="M100 74 V150 M100 98 L72 132 M100 98 L128 132 M100 150 L82 184 M100 150 L118 184"/></svg>
+            <p id="mirrorStatus">Your reflection will appear here</p>
+          </div>
+          <button class="btn btn-ghost btn-sm mirror-cam-btn" id="cameraBtn">🪞 Use my camera as a mirror</button>
+        </div>
+        <div class="timer-block">
+          <div class="timer-ring">
+            <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52"/><circle class="ring-prog" id="ringProg" cx="60" cy="60" r="52"/></svg>
+            <div class="timer-text"><strong id="timerText">0:00</strong><span id="timerLabel">ready</span></div>
+          </div>
+          <div class="timer-controls">
+            <h3 id="exerciseTitle">Choose an exercise</h3>
+            <p id="exerciseStep">Pick a drill on the left — posture reset, gaze, gestures, room entry or comfortable silence.</p>
+            <div class="btn-row">
+              <button class="btn btn-gold btn-sm" id="timerStart">▶ Start</button>
+              <button class="btn btn-ghost btn-sm" id="timerPause" disabled>Pause</button>
+              <button class="btn btn-ghost btn-sm" id="timerReset" disabled>Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="privacy-note reveal">🔒 Camera note: video is processed only in your browser for preview. Nothing is recorded, uploaded or shared.</p>
+  </div>
+</section>
+
+<!-- ══════════ ASSESSMENT ══════════ -->
+<section class="section alt" id="assessment">
+  <div class="wrap narrow">
+    <p class="eyebrow reveal">06 — PERSONAL PRESENCE ASSESSMENT</p>
+    <h2 class="reveal">Where do you <em>stand</em> today?</h2>
+    <p class="lead reveal">Fourteen honest questions across the seven dimensions. Scores are a mirror for self-reflection — not a diagnosis.</p>
+
+    <div class="assess-card reveal" id="assessIntro">
+      <div class="assess-orb" aria-hidden="true"></div>
+      <h3>Your Presence Index</h3>
+      <p>Answer as you actually are in rooms — not as you wish to be. There are no wrong answers, only useful ones.</p>
+      <button class="btn btn-gold" id="assessStart">Begin Assessment</button>
+      <p class="assess-saved" id="assessSaved" hidden></p>
+    </div>
+
+    <div class="assess-card reveal" id="assessQuiz" hidden>
+      <div class="assess-progress"><span id="assessCounter">Question 1 of 14</span><div class="bar"><i id="assessBar"></i></div></div>
+      <p class="assess-dimension" id="assessDimension"></p>
+      <h3 id="assessQuestion"></h3>
+      <div class="likert" id="likertRow" role="radiogroup" aria-label="Answer scale"></div>
+      <div class="likert-labels"><span>Never</span><span>Rarely</span><span>Sometimes</span><span>Often</span><span>Always</span></div>
+      <button class="btn btn-ghost btn-sm" id="assessBack">← Back</button>
+    </div>
+
+    <div class="assess-card reveal" id="assessResults" hidden>
+      <p class="eyebrow center">YOUR PRESENCE INDEX</p>
+      <div class="score-dial">
+        <svg viewBox="0 0 160 160"><circle class="ring-bg" cx="80" cy="80" r="68"/><circle class="ring-prog gold" id="scoreRing" cx="80" cy="80" r="68"/></svg>
+        <div class="score-text"><strong id="scoreValue">—</strong><span id="scoreWord"></span></div>
+      </div>
+      <p class="score-note" id="scoreNote"></p>
+      <div class="dim-bars" id="dimBars"></div>
+      <div class="result-cols">
+        <div><h4>✦ Your strengths</h4><ul id="strengthList"></ul></div>
+        <div><h4>◎ Your growth edge</h4><ul id="growthList"></ul></div>
+      </div>
+      <div class="btn-row center">
+        <a class="btn btn-gold" href="#studio">Train in the Visual Studio</a>
+        <button class="btn btn-ghost" id="assessRetake">Retake</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ DAILY ══════════ -->
+<section class="section" id="daily">
+  <div class="wrap">
+    <p class="eyebrow reveal">07 — DAILY PRESENCE</p>
+    <h2 class="reveal">Small reps.<br><em>Every day.</em></h2>
+    <div class="daily-layout">
+      <article class="daily-card reveal">
+        <p class="daily-date" id="dailyDate"></p>
+        <h3 id="dailyTitle"></h3>
+        <p id="dailyText"></p>
+        <button class="btn btn-gold" id="dailyDone">Mark today done ✓</button>
+        <p class="daily-encourage" id="dailyEncourage"></p>
+      </article>
+      <div class="progress-card reveal">
+        <h3>Your training progress</h3>
+        <div class="progress-line"><span>Pillars learned</span><b id="progPillars">0 / 7</b><div class="bar"><i id="barPillars"></i></div></div>
+        <div class="progress-line"><span>Rooms rehearsed</span><b id="progSims">0 / 5</b><div class="bar"><i id="barSims"></i></div></div>
+        <div class="progress-line"><span>Assessment</span><b id="progAssess">Not taken</b><div class="bar"><i id="barAssess"></i></div></div>
+        <div class="progress-line"><span>Practice streak</span><b id="progStreak">0 days 🔥</b><div class="bar"><i id="barStreak"></i></div></div>
+        <p class="progress-overall">Overall <strong id="progOverall">0%</strong> — gradual improvement beats competition, including with yourself.</p>
+      </div>
+    </div>
+
+    <h3 class="roadmap-title reveal">Your first 14 days</h3>
+    <div class="roadmap reveal" id="roadmap"></div>
+  </div>
+</section>
+
+<!-- ══════════ PHILOSOPHY ══════════ -->
+<section class="philosophy">
+  <div class="wrap narrow center">
+    <p class="eyebrow reveal center">OUR PHILOSOPHY</p>
+    <blockquote class="reveal">“True presence isn’t dominating a room. It’s being the most comfortable version of yourself <em>in</em> any room.”</blockquote>
+    <p class="reveal">Composed without being cold. Confident without being arrogant. Assertive without being aggressive.</p>
+    <a class="btn btn-gold reveal" href="#pillars">Start with Pillar I — Posture</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="logo">PRESENCE<span>.</span></p>
+      <p>Move with intention. Speak with clarity.<br>Carry yourself with confidence.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#pillars">Seven Pillars</a><a href="#studio">Visual Studio</a><a href="#simulator">Simulator</a><a href="#mirror">Mirror Studio</a><a href="#assessment">Assessment</a>
+    </nav>
+    <p class="footer-note">Built from the open project<br><a href="https://github.com/Science-wizard/Body-language-" target="_blank" rel="noopener">Science-wizard/Body-language-</a><br>Presence — The Art of Body Language 🦅</p>
+  </div>
+  <p class="footer-bottom">© 2026 PRESENCE Academy · Confidence without arrogance · Authority without intimidation</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
